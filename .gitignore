@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# 本地工作和敏感设备资料
+private/
+backups/
+logs/
+raw/
+.temp/
+.env
+.env.*
+*.log
+*.cfg
+*.bin
+*.key
+*.pem
+paramtag*
+db_user_cfg*
+db_backup_cfg*
+mac-before-*.txt
+
+# 第三方程序、源码克隆及打包产物
+go_build_zte_go*
+zte-telnet/
+zte-telnet-pr1/
+.build-tools/
+dist/
+*.zip
+*.tar
+*.tar.gz
